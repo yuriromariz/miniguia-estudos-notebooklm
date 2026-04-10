@@ -34,8 +34,7 @@ O vídeo teve duração de 1 minuto e 33 segundos. O conteúdo é conciso, didá
 Foi necessário refazê-lo para adicionar uma questão ausente, pois o NotebookLM não permite adicionar questões novas uma vez pronto o teste. 
 
 
-4. 📝 Miniguia de Estudo (Entrega Final)
-Resumo Estruturado:
+4. 📝 Miniguia de Estudo - Resumo Estruturado:
 
 Guia de Treinamento: Armazenamento e Logística de Medicamentos
 
